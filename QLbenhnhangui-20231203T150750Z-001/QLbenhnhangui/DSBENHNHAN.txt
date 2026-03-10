@@ -1,0 +1,7 @@
+@
+Mabenhnhan: bn01
+Hoten: vy01
+Ngaynhapvien: 11/02/2021
+Phongtheoyeucau: false
+Loaibaohiem: y
+Mabaohiem: 111
